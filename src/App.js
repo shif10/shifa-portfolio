@@ -6,7 +6,7 @@ import { BrowserRouter as Router } from "react-router-dom";
 // import { HeroSection } from "./components/HeroSection/Hero.jsx";
 import { Navbar } from "./components/navbar/Navbar.jsx";
 import { Hero } from "./components/herosection/Hero.jsx";
-import Projects from "./components/Projects/index.js";
+// import Projects from "./components/Projects/index.js";
 import Footer from "./components/Footer";
 import Experience from "./components/Experience";
 import ProjectDetails from "./components/ProjectDetails";
@@ -49,7 +49,7 @@ function App() {
             <Skill />
             <Experience />
           </Wrapper>
-          <Projects openModal={openModal} setOpenModal={setOpenModal} />
+          {/* <Projects openModal={openModal} setOpenModal={setOpenModal} /> */}
           <Wrapper>
             <Education />
             {/* <Contact /> */}
